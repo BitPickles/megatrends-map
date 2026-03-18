@@ -34,7 +34,7 @@ const megatrends = [
     titleEn: "Compute Economy",
     icon: "🖥️",
     color: "#3b82f6",
-    definition: "算力成为类似"石油/黄金"的基础生产资料",
+    definition: "算力成为类似「石油/黄金」的基础生产资料",
     drivers: [
       "AI训练与推理需求爆炸",
       "自动化系统普及"
@@ -311,6 +311,6 @@ const logicChain = [
 const keyConclusions = [
   "世界不会线性发展，而是非线性跳跃",
   "不确定性将成为常态",
-  "资源核心从"土地/资本"转向"算力/能源/时间"",
+  "资源核心从「土地/资本」转向「算力/能源/时间」",
   "个体杠杆能力大幅提升"
 ];
